@@ -1,0 +1,146 @@
+[
+  {
+    "id": "denial-001",
+    "exposure": 26373,
+    "signal": 0.384,
+    "urgency": 2
+  },
+  {
+    "id": "denial-002",
+    "exposure": 20230,
+    "signal": 0.403,
+    "urgency": 7
+  },
+  {
+    "id": "denial-003",
+    "exposure": 18489,
+    "signal": 0.312,
+    "urgency": 2
+  },
+  {
+    "id": "denial-004",
+    "exposure": 74866,
+    "signal": 0.338,
+    "urgency": 3
+  },
+  {
+    "id": "denial-005",
+    "exposure": 84596,
+    "signal": 0.488,
+    "urgency": 5
+  },
+  {
+    "id": "denial-006",
+    "exposure": 28089,
+    "signal": 0.154,
+    "urgency": 5
+  },
+  {
+    "id": "denial-007",
+    "exposure": 64017,
+    "signal": 0.359,
+    "urgency": 6
+  },
+  {
+    "id": "denial-008",
+    "exposure": 11305,
+    "signal": 0.254,
+    "urgency": 8
+  },
+  {
+    "id": "denial-009",
+    "exposure": 70212,
+    "signal": 0.941,
+    "urgency": 4
+  },
+  {
+    "id": "denial-010",
+    "exposure": 4121,
+    "signal": 0.555,
+    "urgency": 9
+  },
+  {
+    "id": "denial-011",
+    "exposure": 53215,
+    "signal": 0.728,
+    "urgency": 2
+  },
+  {
+    "id": "denial-012",
+    "exposure": 9401,
+    "signal": 0.712,
+    "urgency": 1
+  },
+  {
+    "id": "denial-013",
+    "exposure": 87855,
+    "signal": 0.352,
+    "urgency": 8
+  },
+  {
+    "id": "denial-014",
+    "exposure": 53811,
+    "signal": 0.417,
+    "urgency": 2
+  },
+  {
+    "id": "denial-015",
+    "exposure": 35721,
+    "signal": 0.73,
+    "urgency": 2
+  },
+  {
+    "id": "denial-016",
+    "exposure": 24999,
+    "signal": 0.69,
+    "urgency": 2
+  },
+  {
+    "id": "denial-017",
+    "exposure": 35934,
+    "signal": 0.795,
+    "urgency": 8
+  },
+  {
+    "id": "denial-018",
+    "exposure": 21094,
+    "signal": 0.215,
+    "urgency": 8
+  },
+  {
+    "id": "denial-019",
+    "exposure": 3753,
+    "signal": 0.785,
+    "urgency": 9
+  },
+  {
+    "id": "denial-020",
+    "exposure": 18438,
+    "signal": 0.531,
+    "urgency": 1
+  },
+  {
+    "id": "denial-021",
+    "exposure": 68561,
+    "signal": 0.369,
+    "urgency": 8
+  },
+  {
+    "id": "denial-022",
+    "exposure": 49869,
+    "signal": 0.127,
+    "urgency": 2
+  },
+  {
+    "id": "denial-023",
+    "exposure": 13197,
+    "signal": 0.328,
+    "urgency": 6
+  },
+  {
+    "id": "denial-024",
+    "exposure": 74374,
+    "signal": 0.484,
+    "urgency": 3
+  }
+]
